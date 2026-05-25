@@ -1,0 +1,12 @@
+[package]
+name = "agent-knowledge-base"
+version = "0.1.0"
+edition = "2021"
+description = "Simple keyword-indexed knowledge base for LLM agents"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/agent-knowledge-base-rs"
+keywords = ["llm", "agent", "knowledge-base", "retrieval", "index"]
+categories = ["development-tools"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
